@@ -20,7 +20,6 @@ root.render(
     <Provider store={store}>
       <BrowserRouter >
       <Elements stripe={stripePromise}>
-
         <App />
       </Elements>
       </BrowserRouter>
